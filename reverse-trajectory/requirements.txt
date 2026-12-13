@@ -1,0 +1,22 @@
+# Built on ManiSkill 3 (SAPIEN-based simulator). Verified against the official
+# PyPI releases below, installed with:
+#
+#   uv venv --python 3.12 .venv
+#   uv pip install --python .venv/bin/python -r requirements.txt
+#   uv pip install --python .venv/bin/python -e .
+#
+mani-skill>=3.0.1
+sapien>=3.0.1
+torch>=2.8.0
+gymnasium==0.29.1
+numpy>=1.26
+transforms3d
+trimesh
+h5py
+hdf5plugin  # zstd filter for the collected HDF5 datasets
+opencv-python  # HUD overlay in scripts/replay.py
+scipy
+tyro
+wandb
+toml
+tensorboard

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reverse-trajectory"
+version = "0.1.0"
+description = "Train reverse (retreat-from-grasp) trajectories for a ShadowHand dexterous grasping task in SAPIEN"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "mani-skill>=3.0.1",
+    "sapien>=3.0.1",
+    "torch>=2.8.0",
+    "gymnasium==0.29.1",
+    "numpy>=1.26",
+    "transforms3d",
+    "trimesh",
+    "h5py",
+    "hdf5plugin",
+    "opencv-python",
+    "scipy",
+    "tyro",
+    "wandb",
+    "toml",
+    "tensorboard",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]

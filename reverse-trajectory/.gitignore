@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.mp4
+out/
+.venv/
+runs/
+wandb/
+.ruff_cache/
+
+# Collected rollout datasets: tens of GB of regenerable .h5 shards.
+datasets/
