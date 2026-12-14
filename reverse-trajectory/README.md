@@ -2,7 +2,7 @@
 
 Train a reverse dexterous grasping policy on ShadowHand (24-DoF, free palm) in [ManiSkill 3](https://github.com/haosulab/ManiSkill) / SAPIEN. Episodes start on a DexGraspNet grasp and learn to retract smoothly without collision; reversing the collected rollouts produces collision-free approach-and-grasp trajectories.
 
-**Released Dataset:** [`fffffq00/DexGS` on HuggingFace](https://huggingface.co/datasets/fffffq00/DexGS) — 5.19M filtered trajectories across all 5,355 DexGraspNet objects (`69.76 GB`).
+**Released Dataset:** [`DexGS`](https://huggingface.co/datasets/fffffq00/DexGS) on HuggingFace — 5.19M filtered trajectories across all 5,355 DexGraspNet objects (`69.76 GB`).
 
 ## Structure
 
@@ -55,7 +55,7 @@ python scripts/train.py --model mlp --mlp-shared-backbone --mlp-norm layernorm -
 ## 2. Reverse Trajectory Dataset, Collection & Filtering
 
 ### Download Released Dataset
-The full pre-collected and filtered dataset (`5,355` objects, `5,188,573` episodes, `683.6M` frames, `69.76 GB`) is hosted on HuggingFace at [`fffffq00/DexGS`](https://huggingface.co/datasets/fffffq00/DexGS) (`0000_0099/` unpacked for browsing + 53 zero-compression `.zip` archives):
+The full pre-collected and filtered dataset (`5,355` objects, `5,188,573` episodes, `683.6M` frames, `69.76 GB`) is hosted on HuggingFace at [`DexGS`](https://huggingface.co/datasets/fffffq00/DexGS) (`0000_0099/` unpacked for browsing + 53 zero-compression `.zip` archives):
 
 ```bash
 hf download fffffq00/DexGS --repo-type dataset --local-dir datasets
